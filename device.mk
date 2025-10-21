@@ -224,9 +224,13 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayWarm \
     Launcher3OverlayWarm \
     SettingsOverlayWarm \
+    SettingsProviderOverlayWarmPoco \
+    SettingsProviderOverlayWarmRedmi \
     SystemUIOverlayWarm \
     TelephonyOverlayWarm \
-    WifiOverlayWarm
+    WifiOverlayWarm \
+    WifiOverlayWarmPoco \
+    WifiOverlayWarmRedmi
 
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
