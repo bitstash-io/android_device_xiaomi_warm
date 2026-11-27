@@ -1,0 +1,10 @@
+# Bluetooth
+bluetooth.device.default_name=Redmi A4 5G
+
+# Device
+ro.product.odm.brand=Redmi
+ro.product.odm.model=24116RNC1I
+ro.product.odm.name=warm_in
+
+# USB
+vendor.usb.product_string=Redmi A4 5G
